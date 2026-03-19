@@ -1,0 +1,13 @@
+# Ignore medical data and large files
+dataset/
+*.dcm
+*.zip
+
+# Ignore local environment/node files
+node_modules/
+__pycache__/
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db

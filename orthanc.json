@@ -1,0 +1,24 @@
+{
+  "Name": "Orthanc",
+  "HttpPort": 8042,
+
+  "DicomWeb": {
+    "Enable": true,
+    "Root": "/dicom-web/",
+    "EnableWado": true,
+    "EnableQido": true,
+    "EnableStow": true
+  },
+
+  // IMPORTANT: These lines must be at the top level (not inside DicomWeb)
+  "AuthenticationEnabled": false,
+  "RegisteredUsers": {},
+
+  // Allow uploads from your local frontend (browser)
+  "RemoteAccessAllowed": true,
+  "CorsAllowedOrigins": ["*"],
+
+  // Optional but recommended for upload stability
+  "HttpVerboseEnabled": true,  // logs more details for debugging
+  "StorageDirectory": "./OrthancStorage"  // make sure this path exists
+}
